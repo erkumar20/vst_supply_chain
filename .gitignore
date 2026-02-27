@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# Auto-generated files
+*.pdf
+*.log
+
+# OS files
+.DS_Store
